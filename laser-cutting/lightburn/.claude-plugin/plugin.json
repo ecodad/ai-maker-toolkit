@@ -1,0 +1,7 @@
+{
+  "name": "lightburn-skills",
+  "description": "Laser skills for LightBurn: profile interview, test grids and fit tests as native .lbrn2 projects, file checks and a results log.",
+  "version": "0.1.0",
+  "author": { "name": "ecodad" },
+  "license": "MIT"
+}

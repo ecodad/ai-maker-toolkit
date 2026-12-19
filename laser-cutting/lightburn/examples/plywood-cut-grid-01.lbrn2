@@ -1,0 +1,616 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightBurnProject AppVersion="2.2.01" FormatVersion="1" MaterialHeight="0" MirrorX="False" MirrorY="False">
+    <CutSetting type="Cut">
+        <index Value="0"/>
+        <name Value="C00"/>
+        <minPower Value="0"/>
+        <maxPower Value="0"/>
+        <speed Value="100"/>
+        <kerf Value="0"/>
+        <numPasses Value="1"/>
+        <zOffset Value="0"/>
+        <zPerPass Value="0"/>
+        <runBlower Value="0"/>
+        <priority Value="0"/>
+        <hide Value="0"/>
+        <doOutput Value="0"/>
+    </CutSetting>
+    <CutSetting type="Scan">
+        <index Value="1"/>
+        <name Value="LABELS"/>
+        <minPower Value="10"/>
+        <maxPower Value="10"/>
+        <speed Value="50"/>
+        <kerf Value="0"/>
+        <numPasses Value="1"/>
+        <zOffset Value="0"/>
+        <zPerPass Value="0"/>
+        <runBlower Value="1"/>
+        <scanOpt Value="mergeAll"/>
+        <interval Value="0.1"/>
+        <angle Value="0"/>
+        <crossHatch Value="0"/>
+        <priority Value="1"/>
+        <hide Value="0"/>
+        <doOutput Value="1"/>
+    </CutSetting>
+    <CutSetting type="Cut">
+        <index Value="2"/>
+        <name Value="300 mm/min 60%"/>
+        <minPower Value="60"/>
+        <maxPower Value="60"/>
+        <speed Value="5"/>
+        <kerf Value="0"/>
+        <numPasses Value="1"/>
+        <zOffset Value="0"/>
+        <zPerPass Value="0"/>
+        <runBlower Value="1"/>
+        <priority Value="2"/>
+        <hide Value="0"/>
+        <doOutput Value="1"/>
+    </CutSetting>
+    <CutSetting type="Cut">
+        <index Value="3"/>
+        <name Value="300 mm/min 70%"/>
+        <minPower Value="70"/>
+        <maxPower Value="70"/>
+        <speed Value="5"/>
+        <kerf Value="0"/>
+        <numPasses Value="1"/>
+        <zOffset Value="0"/>
+        <zPerPass Value="0"/>
+        <runBlower Value="1"/>
+        <priority Value="3"/>
+        <hide Value="0"/>
+        <doOutput Value="1"/>
+    </CutSetting>
+    <CutSetting type="Cut">
+        <index Value="4"/>
+        <name Value="300 mm/min 80%"/>
+        <minPower Value="80"/>
+        <maxPower Value="80"/>
+        <speed Value="5"/>
+        <kerf Value="0"/>
+        <numPasses Value="1"/>
+        <zOffset Value="0"/>
+        <zPerPass Value="0"/>
+        <runBlower Value="1"/>
+        <priority Value="4"/>
+        <hide Value="0"/>
+        <doOutput Value="1"/>
+    </CutSetting>
+    <CutSetting type="Cut">
+        <index Value="5"/>
+        <name Value="300 mm/min 90%"/>
+        <minPower Value="90"/>
+        <maxPower Value="90"/>
+        <speed Value="5"/>
+        <kerf Value="0"/>
+        <numPasses Value="1"/>
+        <zOffset Value="0"/>
+        <zPerPass Value="0"/>
+        <runBlower Value="1"/>
+        <priority Value="5"/>
+        <hide Value="0"/>
+        <doOutput Value="1"/>
+    </CutSetting>
+    <CutSetting type="Cut">
+        <index Value="6"/>
+        <name Value="300 mm/min 100%"/>
+        <minPower Value="100"/>
+        <maxPower Value="100"/>
+        <speed Value="5"/>
+        <kerf Value="0"/>
+        <numPasses Value="1"/>
+        <zOffset Value="0"/>
+        <zPerPass Value="0"/>
+        <runBlower Value="1"/>
+        <priority Value="6"/>
+        <hide Value="0"/>
+        <doOutput Value="1"/>
+    </CutSetting>
+    <CutSetting type="Cut">
+        <index Value="7"/>
+        <name Value="450 mm/min 60%"/>
+        <minPower Value="60"/>
+        <maxPower Value="60"/>
+        <speed Value="7.5"/>
+        <kerf Value="0"/>
+        <numPasses Value="1"/>
+        <zOffset Value="0"/>
+        <zPerPass Value="0"/>
+        <runBlower Value="1"/>
+        <priority Value="7"/>
+        <hide Value="0"/>
+        <doOutput Value="1"/>
+    </CutSetting>
+    <CutSetting type="Cut">
+        <index Value="8"/>
+        <name Value="450 mm/min 70%"/>
+        <minPower Value="70"/>
+        <maxPower Value="70"/>
+        <speed Value="7.5"/>
+        <kerf Value="0"/>
+        <numPasses Value="1"/>
+        <zOffset Value="0"/>
+        <zPerPass Value="0"/>
+        <runBlower Value="1"/>
+        <priority Value="8"/>
+        <hide Value="0"/>
+        <doOutput Value="1"/>
+    </CutSetting>
+    <CutSetting type="Cut">
+        <index Value="9"/>
+        <name Value="450 mm/min 80%"/>
+        <minPower Value="80"/>
+        <maxPower Value="80"/>
+        <speed Value="7.5"/>
+        <kerf Value="0"/>
+        <numPasses Value="1"/>
+        <zOffset Value="0"/>
+        <zPerPass Value="0"/>
+        <runBlower Value="1"/>
+        <priority Value="9"/>
+        <hide Value="0"/>
+        <doOutput Value="1"/>
+    </CutSetting>
+    <CutSetting type="Cut">
+        <index Value="10"/>
+        <name Value="450 mm/min 90%"/>
+        <minPower Value="90"/>
+        <maxPower Value="90"/>
+        <speed Value="7.5"/>
+        <kerf Value="0"/>
+        <numPasses Value="1"/>
+        <zOffset Value="0"/>
+        <zPerPass Value="0"/>
+        <runBlower Value="1"/>
+        <priority Value="10"/>
+        <hide Value="0"/>
+        <doOutput Value="1"/>
+    </CutSetting>
+    <CutSetting type="Cut">
+        <index Value="11"/>
+        <name Value="450 mm/min 100%"/>
+        <minPower Value="100"/>
+        <maxPower Value="100"/>
+        <speed Value="7.5"/>
+        <kerf Value="0"/>
+        <numPasses Value="1"/>
+        <zOffset Value="0"/>
+        <zPerPass Value="0"/>
+        <runBlower Value="1"/>
+        <priority Value="11"/>
+        <hide Value="0"/>
+        <doOutput Value="1"/>
+    </CutSetting>
+    <CutSetting type="Cut">
+        <index Value="12"/>
+        <name Value="600 mm/min 60%"/>
+        <minPower Value="60"/>
+        <maxPower Value="60"/>
+        <speed Value="10"/>
+        <kerf Value="0"/>
+        <numPasses Value="1"/>
+        <zOffset Value="0"/>
+        <zPerPass Value="0"/>
+        <runBlower Value="1"/>
+        <priority Value="12"/>
+        <hide Value="0"/>
+        <doOutput Value="1"/>
+    </CutSetting>
+    <CutSetting type="Cut">
+        <index Value="13"/>
+        <name Value="600 mm/min 70%"/>
+        <minPower Value="70"/>
+        <maxPower Value="70"/>
+        <speed Value="10"/>
+        <kerf Value="0"/>
+        <numPasses Value="1"/>
+        <zOffset Value="0"/>
+        <zPerPass Value="0"/>
+        <runBlower Value="1"/>
+        <priority Value="13"/>
+        <hide Value="0"/>
+        <doOutput Value="1"/>
+    </CutSetting>
+    <CutSetting type="Cut">
+        <index Value="14"/>
+        <name Value="600 mm/min 80%"/>
+        <minPower Value="80"/>
+        <maxPower Value="80"/>
+        <speed Value="10"/>
+        <kerf Value="0"/>
+        <numPasses Value="1"/>
+        <zOffset Value="0"/>
+        <zPerPass Value="0"/>
+        <runBlower Value="1"/>
+        <priority Value="14"/>
+        <hide Value="0"/>
+        <doOutput Value="1"/>
+    </CutSetting>
+    <CutSetting type="Cut">
+        <index Value="15"/>
+        <name Value="600 mm/min 90%"/>
+        <minPower Value="90"/>
+        <maxPower Value="90"/>
+        <speed Value="10"/>
+        <kerf Value="0"/>
+        <numPasses Value="1"/>
+        <zOffset Value="0"/>
+        <zPerPass Value="0"/>
+        <runBlower Value="1"/>
+        <priority Value="15"/>
+        <hide Value="0"/>
+        <doOutput Value="1"/>
+    </CutSetting>
+    <CutSetting type="Cut">
+        <index Value="16"/>
+        <name Value="600 mm/min 100%"/>
+        <minPower Value="100"/>
+        <maxPower Value="100"/>
+        <speed Value="10"/>
+        <kerf Value="0"/>
+        <numPasses Value="1"/>
+        <zOffset Value="0"/>
+        <zPerPass Value="0"/>
+        <runBlower Value="1"/>
+        <priority Value="16"/>
+        <hide Value="0"/>
+        <doOutput Value="1"/>
+    </CutSetting>
+    <CutSetting type="Cut">
+        <index Value="17"/>
+        <name Value="750 mm/min 60%"/>
+        <minPower Value="60"/>
+        <maxPower Value="60"/>
+        <speed Value="12.5"/>
+        <kerf Value="0"/>
+        <numPasses Value="1"/>
+        <zOffset Value="0"/>
+        <zPerPass Value="0"/>
+        <runBlower Value="1"/>
+        <priority Value="17"/>
+        <hide Value="0"/>
+        <doOutput Value="1"/>
+    </CutSetting>
+    <CutSetting type="Cut">
+        <index Value="18"/>
+        <name Value="750 mm/min 70%"/>
+        <minPower Value="70"/>
+        <maxPower Value="70"/>
+        <speed Value="12.5"/>
+        <kerf Value="0"/>
+        <numPasses Value="1"/>
+        <zOffset Value="0"/>
+        <zPerPass Value="0"/>
+        <runBlower Value="1"/>
+        <priority Value="18"/>
+        <hide Value="0"/>
+        <doOutput Value="1"/>
+    </CutSetting>
+    <CutSetting type="Cut">
+        <index Value="19"/>
+        <name Value="750 mm/min 80%"/>
+        <minPower Value="80"/>
+        <maxPower Value="80"/>
+        <speed Value="12.5"/>
+        <kerf Value="0"/>
+        <numPasses Value="1"/>
+        <zOffset Value="0"/>
+        <zPerPass Value="0"/>
+        <runBlower Value="1"/>
+        <priority Value="19"/>
+        <hide Value="0"/>
+        <doOutput Value="1"/>
+    </CutSetting>
+    <CutSetting type="Cut">
+        <index Value="20"/>
+        <name Value="750 mm/min 90%"/>
+        <minPower Value="90"/>
+        <maxPower Value="90"/>
+        <speed Value="12.5"/>
+        <kerf Value="0"/>
+        <numPasses Value="1"/>
+        <zOffset Value="0"/>
+        <zPerPass Value="0"/>
+        <runBlower Value="1"/>
+        <priority Value="20"/>
+        <hide Value="0"/>
+        <doOutput Value="1"/>
+    </CutSetting>
+    <CutSetting type="Cut">
+        <index Value="21"/>
+        <name Value="750 mm/min 100%"/>
+        <minPower Value="100"/>
+        <maxPower Value="100"/>
+        <speed Value="12.5"/>
+        <kerf Value="0"/>
+        <numPasses Value="1"/>
+        <zOffset Value="0"/>
+        <zPerPass Value="0"/>
+        <runBlower Value="1"/>
+        <priority Value="21"/>
+        <hide Value="0"/>
+        <doOutput Value="1"/>
+    </CutSetting>
+    <CutSetting type="Cut">
+        <index Value="22"/>
+        <name Value="900 mm/min 60%"/>
+        <minPower Value="60"/>
+        <maxPower Value="60"/>
+        <speed Value="15"/>
+        <kerf Value="0"/>
+        <numPasses Value="1"/>
+        <zOffset Value="0"/>
+        <zPerPass Value="0"/>
+        <runBlower Value="1"/>
+        <priority Value="22"/>
+        <hide Value="0"/>
+        <doOutput Value="1"/>
+    </CutSetting>
+    <CutSetting type="Cut">
+        <index Value="23"/>
+        <name Value="900 mm/min 70%"/>
+        <minPower Value="70"/>
+        <maxPower Value="70"/>
+        <speed Value="15"/>
+        <kerf Value="0"/>
+        <numPasses Value="1"/>
+        <zOffset Value="0"/>
+        <zPerPass Value="0"/>
+        <runBlower Value="1"/>
+        <priority Value="23"/>
+        <hide Value="0"/>
+        <doOutput Value="1"/>
+    </CutSetting>
+    <CutSetting type="Cut">
+        <index Value="24"/>
+        <name Value="900 mm/min 80%"/>
+        <minPower Value="80"/>
+        <maxPower Value="80"/>
+        <speed Value="15"/>
+        <kerf Value="0"/>
+        <numPasses Value="1"/>
+        <zOffset Value="0"/>
+        <zPerPass Value="0"/>
+        <runBlower Value="1"/>
+        <priority Value="24"/>
+        <hide Value="0"/>
+        <doOutput Value="1"/>
+    </CutSetting>
+    <CutSetting type="Cut">
+        <index Value="25"/>
+        <name Value="900 mm/min 90%"/>
+        <minPower Value="90"/>
+        <maxPower Value="90"/>
+        <speed Value="15"/>
+        <kerf Value="0"/>
+        <numPasses Value="1"/>
+        <zOffset Value="0"/>
+        <zPerPass Value="0"/>
+        <runBlower Value="1"/>
+        <priority Value="25"/>
+        <hide Value="0"/>
+        <doOutput Value="1"/>
+    </CutSetting>
+    <CutSetting type="Cut">
+        <index Value="26"/>
+        <name Value="900 mm/min 100%"/>
+        <minPower Value="100"/>
+        <maxPower Value="100"/>
+        <speed Value="15"/>
+        <kerf Value="0"/>
+        <numPasses Value="1"/>
+        <zOffset Value="0"/>
+        <zPerPass Value="0"/>
+        <runBlower Value="1"/>
+        <priority Value="26"/>
+        <hide Value="0"/>
+        <doOutput Value="1"/>
+    </CutSetting>
+    <Shape Type="Path" CutIndex="1">
+        <XForm>1 0 0 1 0 0</XForm>
+        <VertList>V10.51 63.08c0x1c1x1V11.14 63.08c0x1c1x1V11.14 63.5c0x1c1x1V10.51 63.5c0x1c1x1V11.23 62.09c0x1c1x1V11.65 62.09c0x1c1x1V11.65 63.5c0x1c1x1V11.23 63.5c0x1c1x1V10.51 61.79c0x1c1x1V11.14 61.79c0x1c1x1V11.14 62.21c0x1c1x1V10.51 62.21c0x1c1x1V11.23 60.5c0x1c1x1V11.65 60.5c0x1c1x1V11.65 61.91c0x1c1x1V11.23 61.91c0x1c1x1V10.51 60.5c0x1c1x1V11.14 60.5c0x1c1x1V11.14 60.92c0x1c1x1V10.51 60.92c0x1c1x1V12.82 63.08c0x1c1x1V13.45 63.08c0x1c1x1V13.45 63.5c0x1c1x1V12.82 63.5c0x1c1x1V13.54 62.09c0x1c1x1V13.96 62.09c0x1c1x1V13.96 63.5c0x1c1x1V13.54 63.5c0x1c1x1V13.54 60.5c0x1c1x1V13.96 60.5c0x1c1x1V13.96 61.91c0x1c1x1V13.54 61.91c0x1c1x1V12.82 60.5c0x1c1x1V13.45 60.5c0x1c1x1V13.45 60.92c0x1c1x1V12.82 60.92c0x1c1x1V12.31 60.5c0x1c1x1V12.73 60.5c0x1c1x1V12.73 61.91c0x1c1x1V12.31 61.91c0x1c1x1V12.31 62.09c0x1c1x1V12.73 62.09c0x1c1x1V12.73 63.5c0x1c1x1V12.31 63.5c0x1c1x1V15.13 63.08c0x1c1x1V15.76 63.08c0x1c1x1V15.76 63.5c0x1c1x1V15.13 63.5c0x1c1x1V15.85 62.09c0x1c1x1V16.27 62.09c0x1c1x1V16.27 63.5c0x1c1x1V15.85 63.5c0x1c1x1V15.85 60.5c0x1c1x1V16.27 60.5c0x1c1x1V16.27 61.91c0x1c1x1V15.85 61.91c0x1c1x1V15.13 60.5c0x1c1x1V15.76 60.5c0x1c1x1V15.76 60.92c0x1c1x1V15.13 60.92c0x1c1x1V14.62 60.5c0x1c1x1V15.04 60.5c0x1c1x1V15.04 61.91c0x1c1x1V14.62 61.91c0x1c1x1V14.62 62.09c0x1c1x1V15.04 62.09c0x1c1x1V15.04 63.5c0x1c1x1V14.62 63.5c0x1c1x1</VertList>
+        <PrimList>L0 1L1 2L2 3L3 0L4 5L5 6L6 7L7 4L8 9L9 10L10 11L11 8L12 13L13 14L14 15L15 12L16 17L17 18L18 19L19 16L20 21L21 22L22 23L23 20L24 25L25 26L26 27L27 24L28 29L29 30L30 31L31 28L32 33L33 34L34 35L35 32L36 37L37 38L38 39L39 36L40 41L41 42L42 43L43 40L44 45L45 46L46 47L47 44L48 49L49 50L50 51L51 48L52 53L53 54L54 55L55 52L56 57L57 58L58 59L59 56L60 61L61 62L62 63L63 60L64 65L65 66L66 67L67 64</PrimList>
+    </Shape>
+    <Shape Type="Path" CutIndex="1">
+        <XForm>1 0 0 1 0 0</XForm>
+        <VertList>V10 50.09c0x1c1x1V10.42 50.09c0x1c1x1V10.42 51.5c0x1c1x1V10 51.5c0x1c1x1V10.51 49.79c0x1c1x1V11.14 49.79c0x1c1x1V11.14 50.21c0x1c1x1V10.51 50.21c0x1c1x1V11.23 50.09c0x1c1x1V11.65 50.09c0x1c1x1V11.65 51.5c0x1c1x1V11.23 51.5c0x1c1x1V11.23 48.5c0x1c1x1V11.65 48.5c0x1c1x1V11.65 49.91c0x1c1x1V11.23 49.91c0x1c1x1V12.82 51.08c0x1c1x1V13.45 51.08c0x1c1x1V13.45 51.5c0x1c1x1V12.82 51.5c0x1c1x1V12.31 50.09c0x1c1x1V12.73 50.09c0x1c1x1V12.73 51.5c0x1c1x1V12.31 51.5c0x1c1x1V12.82 49.79c0x1c1x1V13.45 49.79c0x1c1x1V13.45 50.21c0x1c1x1V12.82 50.21c0x1c1x1V13.54 48.5c0x1c1x1V13.96 48.5c0x1c1x1V13.96 49.91c0x1c1x1V13.54 49.91c0x1c1x1V12.82 48.5c0x1c1x1V13.45 48.5c0x1c1x1V13.45 48.92c0x1c1x1V12.82 48.92c0x1c1x1V15.13 51.08c0x1c1x1V15.76 51.08c0x1c1x1V15.76 51.5c0x1c1x1V15.13 51.5c0x1c1x1V15.85 50.09c0x1c1x1V16.27 50.09c0x1c1x1V16.27 51.5c0x1c1x1V15.85 51.5c0x1c1x1V15.85 48.5c0x1c1x1V16.27 48.5c0x1c1x1V16.27 49.91c0x1c1x1V15.85 49.91c0x1c1x1V15.13 48.5c0x1c1x1V15.76 48.5c0x1c1x1V15.76 48.92c0x1c1x1V15.13 48.92c0x1c1x1V14.62 48.5c0x1c1x1V15.04 48.5c0x1c1x1V15.04 49.91c0x1c1x1V14.62 49.91c0x1c1x1V14.62 50.09c0x1c1x1V15.04 50.09c0x1c1x1V15.04 51.5c0x1c1x1V14.62 51.5c0x1c1x1</VertList>
+        <PrimList>L0 1L1 2L2 3L3 0L4 5L5 6L6 7L7 4L8 9L9 10L10 11L11 8L12 13L13 14L14 15L15 12L16 17L17 18L18 19L19 16L20 21L21 22L22 23L23 20L24 25L25 26L26 27L27 24L28 29L29 30L30 31L31 28L32 33L33 34L34 35L35 32L36 37L37 38L38 39L39 36L40 41L41 42L42 43L43 40L44 45L45 46L46 47L47 44L48 49L49 50L50 51L51 48L52 53L53 54L54 55L55 52L56 57L57 58L58 59L59 56</PrimList>
+    </Shape>
+    <Shape Type="Path" CutIndex="1">
+        <XForm>1 0 0 1 0 0</XForm>
+        <VertList>V10.51 39.08c0x1c1x1V11.14 39.08c0x1c1x1V11.14 39.5c0x1c1x1V10.51 39.5c0x1c1x1V10 38.09c0x1c1x1V10.42 38.09c0x1c1x1V10.42 39.5c0x1c1x1V10 39.5c0x1c1x1V10.51 37.79c0x1c1x1V11.14 37.79c0x1c1x1V11.14 38.21c0x1c1x1V10.51 38.21c0x1c1x1V10 36.5c0x1c1x1V10.42 36.5c0x1c1x1V10.42 37.91c0x1c1x1V10 37.91c0x1c1x1V10.51 36.5c0x1c1x1V11.14 36.5c0x1c1x1V11.14 36.92c0x1c1x1V10.51 36.92c0x1c1x1V11.23 36.5c0x1c1x1V11.65 36.5c0x1c1x1V11.65 37.91c0x1c1x1V11.23 37.91c0x1c1x1V12.82 39.08c0x1c1x1V13.45 39.08c0x1c1x1V13.45 39.5c0x1c1x1V12.82 39.5c0x1c1x1V13.54 38.09c0x1c1x1V13.96 38.09c0x1c1x1V13.96 39.5c0x1c1x1V13.54 39.5c0x1c1x1V13.54 36.5c0x1c1x1V13.96 36.5c0x1c1x1V13.96 37.91c0x1c1x1V13.54 37.91c0x1c1x1V12.82 36.5c0x1c1x1V13.45 36.5c0x1c1x1V13.45 36.92c0x1c1x1V12.82 36.92c0x1c1x1V12.31 36.5c0x1c1x1V12.73 36.5c0x1c1x1V12.73 37.91c0x1c1x1V12.31 37.91c0x1c1x1V12.31 38.09c0x1c1x1V12.73 38.09c0x1c1x1V12.73 39.5c0x1c1x1V12.31 39.5c0x1c1x1V15.13 39.08c0x1c1x1V15.76 39.08c0x1c1x1V15.76 39.5c0x1c1x1V15.13 39.5c0x1c1x1V15.85 38.09c0x1c1x1V16.27 38.09c0x1c1x1V16.27 39.5c0x1c1x1V15.85 39.5c0x1c1x1V15.85 36.5c0x1c1x1V16.27 36.5c0x1c1x1V16.27 37.91c0x1c1x1V15.85 37.91c0x1c1x1V15.13 36.5c0x1c1x1V15.76 36.5c0x1c1x1V15.76 36.92c0x1c1x1V15.13 36.92c0x1c1x1V14.62 36.5c0x1c1x1V15.04 36.5c0x1c1x1V15.04 37.91c0x1c1x1V14.62 37.91c0x1c1x1V14.62 38.09c0x1c1x1V15.04 38.09c0x1c1x1V15.04 39.5c0x1c1x1V14.62 39.5c0x1c1x1</VertList>
+        <PrimList>L0 1L1 2L2 3L3 0L4 5L5 6L6 7L7 4L8 9L9 10L10 11L11 8L12 13L13 14L14 15L15 12L16 17L17 18L18 19L19 16L20 21L21 22L22 23L23 20L24 25L25 26L26 27L27 24L28 29L29 30L30 31L31 28L32 33L33 34L34 35L35 32L36 37L37 38L38 39L39 36L40 41L41 42L42 43L43 40L44 45L45 46L46 47L47 44L48 49L49 50L50 51L51 48L52 53L53 54L54 55L55 52L56 57L57 58L58 59L59 56L60 61L61 62L62 63L63 60L64 65L65 66L66 67L67 64L68 69L69 70L70 71L71 68</PrimList>
+    </Shape>
+    <Shape Type="Path" CutIndex="1">
+        <XForm>1 0 0 1 0 0</XForm>
+        <VertList>V10.51 27.08c0x1c1x1V11.14 27.08c0x1c1x1V11.14 27.5c0x1c1x1V10.51 27.5c0x1c1x1V11.23 26.09c0x1c1x1V11.65 26.09c0x1c1x1V11.65 27.5c0x1c1x1V11.23 27.5c0x1c1x1V11.23 24.5c0x1c1x1V11.65 24.5c0x1c1x1V11.65 25.91c0x1c1x1V11.23 25.91c0x1c1x1V10 26.09c0x1c1x1V10.42 26.09c0x1c1x1V10.42 27.5c0x1c1x1V10 27.5c0x1c1x1V12.82 27.08c0x1c1x1V13.45 27.08c0x1c1x1V13.45 27.5c0x1c1x1V12.82 27.5c0x1c1x1V12.31 26.09c0x1c1x1V12.73 26.09c0x1c1x1V12.73 27.5c0x1c1x1V12.31 27.5c0x1c1x1V12.82 25.79c0x1c1x1V13.45 25.79c0x1c1x1V13.45 26.21c0x1c1x1V12.82 26.21c0x1c1x1V13.54 24.5c0x1c1x1V13.96 24.5c0x1c1x1V13.96 25.91c0x1c1x1V13.54 25.91c0x1c1x1V12.82 24.5c0x1c1x1V13.45 24.5c0x1c1x1V13.45 24.92c0x1c1x1V12.82 24.92c0x1c1x1V15.13 27.08c0x1c1x1V15.76 27.08c0x1c1x1V15.76 27.5c0x1c1x1V15.13 27.5c0x1c1x1V15.85 26.09c0x1c1x1V16.27 26.09c0x1c1x1V16.27 27.5c0x1c1x1V15.85 27.5c0x1c1x1V15.85 24.5c0x1c1x1V16.27 24.5c0x1c1x1V16.27 25.91c0x1c1x1V15.85 25.91c0x1c1x1V15.13 24.5c0x1c1x1V15.76 24.5c0x1c1x1V15.76 24.92c0x1c1x1V15.13 24.92c0x1c1x1V14.62 24.5c0x1c1x1V15.04 24.5c0x1c1x1V15.04 25.91c0x1c1x1V14.62 25.91c0x1c1x1V14.62 26.09c0x1c1x1V15.04 26.09c0x1c1x1V15.04 27.5c0x1c1x1V14.62 27.5c0x1c1x1</VertList>
+        <PrimList>L0 1L1 2L2 3L3 0L4 5L5 6L6 7L7 4L8 9L9 10L10 11L11 8L12 13L13 14L14 15L15 12L16 17L17 18L18 19L19 16L20 21L21 22L22 23L23 20L24 25L25 26L26 27L27 24L28 29L29 30L30 31L31 28L32 33L33 34L34 35L35 32L36 37L37 38L38 39L39 36L40 41L41 42L42 43L43 40L44 45L45 46L46 47L47 44L48 49L49 50L50 51L51 48L52 53L53 54L54 55L55 52L56 57L57 58L58 59L59 56</PrimList>
+    </Shape>
+    <Shape Type="Path" CutIndex="1">
+        <XForm>1 0 0 1 0 0</XForm>
+        <VertList>V10.51 15.08c0x1c1x1V11.14 15.08c0x1c1x1V11.14 15.5c0x1c1x1V10.51 15.5c0x1c1x1V11.23 14.09c0x1c1x1V11.65 14.09c0x1c1x1V11.65 15.5c0x1c1x1V11.23 15.5c0x1c1x1V11.23 12.5c0x1c1x1V11.65 12.5c0x1c1x1V11.65 13.91c0x1c1x1V11.23 13.91c0x1c1x1V10.51 12.5c0x1c1x1V11.14 12.5c0x1c1x1V11.14 12.92c0x1c1x1V10.51 12.92c0x1c1x1V10 14.09c0x1c1x1V10.42 14.09c0x1c1x1V10.42 15.5c0x1c1x1V10 15.5c0x1c1x1V10.51 13.79c0x1c1x1V11.14 13.79c0x1c1x1V11.14 14.21c0x1c1x1V10.51 14.21c0x1c1x1V12.82 15.08c0x1c1x1V13.45 15.08c0x1c1x1V13.45 15.5c0x1c1x1V12.82 15.5c0x1c1x1V13.54 14.09c0x1c1x1V13.96 14.09c0x1c1x1V13.96 15.5c0x1c1x1V13.54 15.5c0x1c1x1V13.54 12.5c0x1c1x1V13.96 12.5c0x1c1x1V13.96 13.91c0x1c1x1V13.54 13.91c0x1c1x1V12.82 12.5c0x1c1x1V13.45 12.5c0x1c1x1V13.45 12.92c0x1c1x1V12.82 12.92c0x1c1x1V12.31 12.5c0x1c1x1V12.73 12.5c0x1c1x1V12.73 13.91c0x1c1x1V12.31 13.91c0x1c1x1V12.31 14.09c0x1c1x1V12.73 14.09c0x1c1x1V12.73 15.5c0x1c1x1V12.31 15.5c0x1c1x1V15.13 15.08c0x1c1x1V15.76 15.08c0x1c1x1V15.76 15.5c0x1c1x1V15.13 15.5c0x1c1x1V15.85 14.09c0x1c1x1V16.27 14.09c0x1c1x1V16.27 15.5c0x1c1x1V15.85 15.5c0x1c1x1V15.85 12.5c0x1c1x1V16.27 12.5c0x1c1x1V16.27 13.91c0x1c1x1V15.85 13.91c0x1c1x1V15.13 12.5c0x1c1x1V15.76 12.5c0x1c1x1V15.76 12.92c0x1c1x1V15.13 12.92c0x1c1x1V14.62 12.5c0x1c1x1V15.04 12.5c0x1c1x1V15.04 13.91c0x1c1x1V14.62 13.91c0x1c1x1V14.62 14.09c0x1c1x1V15.04 14.09c0x1c1x1V15.04 15.5c0x1c1x1V14.62 15.5c0x1c1x1</VertList>
+        <PrimList>L0 1L1 2L2 3L3 0L4 5L5 6L6 7L7 4L8 9L9 10L10 11L11 8L12 13L13 14L14 15L15 12L16 17L17 18L18 19L19 16L20 21L21 22L22 23L23 20L24 25L25 26L26 27L27 24L28 29L29 30L30 31L31 28L32 33L33 34L34 35L35 32L36 37L37 38L38 39L39 36L40 41L41 42L42 43L43 40L44 45L45 46L46 47L47 44L48 49L49 50L50 51L51 48L52 53L53 54L54 55L55 52L56 57L57 58L58 59L59 56L60 61L61 62L62 63L63 60L64 65L65 66L66 67L67 64L68 69L69 70L70 71L71 68</PrimList>
+    </Shape>
+    <Shape Type="Path" CutIndex="1">
+        <XForm>1 0 0 1 0 0</XForm>
+        <VertList>V25.645 72.58c0x1c1x1V26.275 72.58c0x1c1x1V26.275 73c0x1c1x1V25.645 73c0x1c1x1V25.135 71.59c0x1c1x1V25.555 71.59c0x1c1x1V25.555 73c0x1c1x1V25.135 73c0x1c1x1V25.645 71.29c0x1c1x1V26.275 71.29c0x1c1x1V26.275 71.71c0x1c1x1V25.645 71.71c0x1c1x1V25.135 70c0x1c1x1V25.555 70c0x1c1x1V25.555 71.41c0x1c1x1V25.135 71.41c0x1c1x1V25.645 70c0x1c1x1V26.275 70c0x1c1x1V26.275 70.42c0x1c1x1V25.645 70.42c0x1c1x1V26.365 70c0x1c1x1V26.785 70c0x1c1x1V26.785 71.41c0x1c1x1V26.365 71.41c0x1c1x1V27.955 72.58c0x1c1x1V28.585 72.58c0x1c1x1V28.585 73c0x1c1x1V27.955 73c0x1c1x1V28.675 71.59c0x1c1x1V29.095 71.59c0x1c1x1V29.095 73c0x1c1x1V28.675 73c0x1c1x1V28.675 70c0x1c1x1V29.095 70c0x1c1x1V29.095 71.41c0x1c1x1V28.675 71.41c0x1c1x1V27.955 70c0x1c1x1V28.585 70c0x1c1x1V28.585 70.42c0x1c1x1V27.955 70.42c0x1c1x1V27.445 70c0x1c1x1V27.865 70c0x1c1x1V27.865 71.41c0x1c1x1V27.445 71.41c0x1c1x1V27.445 71.59c0x1c1x1V27.865 71.59c0x1c1x1V27.865 73c0x1c1x1V27.445 73c0x1c1x1V29.755 70c0x1c1x1V30.175 70c0x1c1x1V31.405 73c0x1c1x1V30.985 73c0x1c1x1V29.755 72.34c0x1c1x1V30.415 72.34c0x1c1x1V30.415 73c0x1c1x1V29.755 73c0x1c1x1V30.745 70c0x1c1x1V31.405 70c0x1c1x1V31.405 70.66c0x1c1x1V30.745 70.66c0x1c1x1</VertList>
+        <PrimList>L0 1L1 2L2 3L3 0L4 5L5 6L6 7L7 4L8 9L9 10L10 11L11 8L12 13L13 14L14 15L15 12L16 17L17 18L18 19L19 16L20 21L21 22L22 23L23 20L24 25L25 26L26 27L27 24L28 29L29 30L30 31L31 28L32 33L33 34L34 35L35 32L36 37L37 38L38 39L39 36L40 41L41 42L42 43L43 40L44 45L45 46L46 47L47 44L48 49L49 50L50 51L51 48L52 53L53 54L54 55L55 52L56 57L57 58L58 59L59 56</PrimList>
+    </Shape>
+    <Shape Type="Path" CutIndex="1">
+        <XForm>1 0 0 1 0 0</XForm>
+        <VertList>V45.645 72.58c0x1c1x1V46.275 72.58c0x1c1x1V46.275 73c0x1c1x1V45.645 73c0x1c1x1V46.365 71.59c0x1c1x1V46.785 71.59c0x1c1x1V46.785 73c0x1c1x1V46.365 73c0x1c1x1V46.365 70c0x1c1x1V46.785 70c0x1c1x1V46.785 71.41c0x1c1x1V46.365 71.41c0x1c1x1V45.135 71.59c0x1c1x1V45.555 71.59c0x1c1x1V45.555 73c0x1c1x1V45.135 73c0x1c1x1V47.955 72.58c0x1c1x1V48.585 72.58c0x1c1x1V48.585 73c0x1c1x1V47.955 73c0x1c1x1V48.675 71.59c0x1c1x1V49.095 71.59c0x1c1x1V49.095 73c0x1c1x1V48.675 73c0x1c1x1V48.675 70c0x1c1x1V49.095 70c0x1c1x1V49.095 71.41c0x1c1x1V48.675 71.41c0x1c1x1V47.955 70c0x1c1x1V48.585 70c0x1c1x1V48.585 70.42c0x1c1x1V47.955 70.42c0x1c1x1V47.445 70c0x1c1x1V47.865 70c0x1c1x1V47.865 71.41c0x1c1x1V47.445 71.41c0x1c1x1V47.445 71.59c0x1c1x1V47.865 71.59c0x1c1x1V47.865 73c0x1c1x1V47.445 73c0x1c1x1V49.755 70c0x1c1x1V50.175 70c0x1c1x1V51.405 73c0x1c1x1V50.985 73c0x1c1x1V49.755 72.34c0x1c1x1V50.415 72.34c0x1c1x1V50.415 73c0x1c1x1V49.755 73c0x1c1x1V50.745 70c0x1c1x1V51.405 70c0x1c1x1V51.405 70.66c0x1c1x1V50.745 70.66c0x1c1x1</VertList>
+        <PrimList>L0 1L1 2L2 3L3 0L4 5L5 6L6 7L7 4L8 9L9 10L10 11L11 8L12 13L13 14L14 15L15 12L16 17L17 18L18 19L19 16L20 21L21 22L22 23L23 20L24 25L25 26L26 27L27 24L28 29L29 30L30 31L31 28L32 33L33 34L34 35L35 32L36 37L37 38L38 39L39 36L40 41L41 42L42 43L43 40L44 45L45 46L46 47L47 44L48 49L49 50L50 51L51 48</PrimList>
+    </Shape>
+    <Shape Type="Path" CutIndex="1">
+        <XForm>1 0 0 1 0 0</XForm>
+        <VertList>V65.645 72.58c0x1c1x1V66.275 72.58c0x1c1x1V66.275 73c0x1c1x1V65.645 73c0x1c1x1V66.365 71.59c0x1c1x1V66.785 71.59c0x1c1x1V66.785 73c0x1c1x1V66.365 73c0x1c1x1V66.365 70c0x1c1x1V66.785 70c0x1c1x1V66.785 71.41c0x1c1x1V66.365 71.41c0x1c1x1V65.645 70c0x1c1x1V66.275 70c0x1c1x1V66.275 70.42c0x1c1x1V65.645 70.42c0x1c1x1V65.135 70c0x1c1x1V65.555 70c0x1c1x1V65.555 71.41c0x1c1x1V65.135 71.41c0x1c1x1V65.135 71.59c0x1c1x1V65.555 71.59c0x1c1x1V65.555 73c0x1c1x1V65.135 73c0x1c1x1V65.645 71.29c0x1c1x1V66.275 71.29c0x1c1x1V66.275 71.71c0x1c1x1V65.645 71.71c0x1c1x1V67.955 72.58c0x1c1x1V68.585 72.58c0x1c1x1V68.585 73c0x1c1x1V67.955 73c0x1c1x1V68.675 71.59c0x1c1x1V69.095 71.59c0x1c1x1V69.095 73c0x1c1x1V68.675 73c0x1c1x1V68.675 70c0x1c1x1V69.095 70c0x1c1x1V69.095 71.41c0x1c1x1V68.675 71.41c0x1c1x1V67.955 70c0x1c1x1V68.585 70c0x1c1x1V68.585 70.42c0x1c1x1V67.955 70.42c0x1c1x1V67.445 70c0x1c1x1V67.865 70c0x1c1x1V67.865 71.41c0x1c1x1V67.445 71.41c0x1c1x1V67.445 71.59c0x1c1x1V67.865 71.59c0x1c1x1V67.865 73c0x1c1x1V67.445 73c0x1c1x1V69.755 70c0x1c1x1V70.175 70c0x1c1x1V71.405 73c0x1c1x1V70.985 73c0x1c1x1V69.755 72.34c0x1c1x1V70.415 72.34c0x1c1x1V70.415 73c0x1c1x1V69.755 73c0x1c1x1V70.745 70c0x1c1x1V71.405 70c0x1c1x1V71.405 70.66c0x1c1x1V70.745 70.66c0x1c1x1</VertList>
+        <PrimList>L0 1L1 2L2 3L3 0L4 5L5 6L6 7L7 4L8 9L9 10L10 11L11 8L12 13L13 14L14 15L15 12L16 17L17 18L18 19L19 16L20 21L21 22L22 23L23 20L24 25L25 26L26 27L27 24L28 29L29 30L30 31L31 28L32 33L33 34L34 35L35 32L36 37L37 38L38 39L39 36L40 41L41 42L42 43L43 40L44 45L45 46L46 47L47 44L48 49L49 50L50 51L51 48L52 53L53 54L54 55L55 52L56 57L57 58L58 59L59 56L60 61L61 62L62 63L63 60</PrimList>
+    </Shape>
+    <Shape Type="Path" CutIndex="1">
+        <XForm>1 0 0 1 0 0</XForm>
+        <VertList>V85.645 72.58c0x1c1x1V86.275 72.58c0x1c1x1V86.275 73c0x1c1x1V85.645 73c0x1c1x1V86.365 71.59c0x1c1x1V86.785 71.59c0x1c1x1V86.785 73c0x1c1x1V86.365 73c0x1c1x1V86.365 70c0x1c1x1V86.785 70c0x1c1x1V86.785 71.41c0x1c1x1V86.365 71.41c0x1c1x1V85.645 70c0x1c1x1V86.275 70c0x1c1x1V86.275 70.42c0x1c1x1V85.645 70.42c0x1c1x1V85.135 71.59c0x1c1x1V85.555 71.59c0x1c1x1V85.555 73c0x1c1x1V85.135 73c0x1c1x1V85.645 71.29c0x1c1x1V86.275 71.29c0x1c1x1V86.275 71.71c0x1c1x1V85.645 71.71c0x1c1x1V87.955 72.58c0x1c1x1V88.585 72.58c0x1c1x1V88.585 73c0x1c1x1V87.955 73c0x1c1x1V88.675 71.59c0x1c1x1V89.095 71.59c0x1c1x1V89.095 73c0x1c1x1V88.675 73c0x1c1x1V88.675 70c0x1c1x1V89.095 70c0x1c1x1V89.095 71.41c0x1c1x1V88.675 71.41c0x1c1x1V87.955 70c0x1c1x1V88.585 70c0x1c1x1V88.585 70.42c0x1c1x1V87.955 70.42c0x1c1x1V87.445 70c0x1c1x1V87.865 70c0x1c1x1V87.865 71.41c0x1c1x1V87.445 71.41c0x1c1x1V87.445 71.59c0x1c1x1V87.865 71.59c0x1c1x1V87.865 73c0x1c1x1V87.445 73c0x1c1x1V89.755 70c0x1c1x1V90.175 70c0x1c1x1V91.405 73c0x1c1x1V90.985 73c0x1c1x1V89.755 72.34c0x1c1x1V90.415 72.34c0x1c1x1V90.415 73c0x1c1x1V89.755 73c0x1c1x1V90.745 70c0x1c1x1V91.405 70c0x1c1x1V91.405 70.66c0x1c1x1V90.745 70.66c0x1c1x1</VertList>
+        <PrimList>L0 1L1 2L2 3L3 0L4 5L5 6L6 7L7 4L8 9L9 10L10 11L11 8L12 13L13 14L14 15L15 12L16 17L17 18L18 19L19 16L20 21L21 22L22 23L23 20L24 25L25 26L26 27L27 24L28 29L29 30L30 31L31 28L32 33L33 34L34 35L35 32L36 37L37 38L38 39L39 36L40 41L41 42L42 43L43 40L44 45L45 46L46 47L47 44L48 49L49 50L50 51L51 48L52 53L53 54L54 55L55 52L56 57L57 58L58 59L59 56</PrimList>
+    </Shape>
+    <Shape Type="Path" CutIndex="1">
+        <XForm>1 0 0 1 0 0</XForm>
+        <VertList>V105.21 71.59c0x1c1x1V105.63 71.59c0x1c1x1V105.63 73c0x1c1x1V105.21 73c0x1c1x1V105.21 70c0x1c1x1V105.63 70c0x1c1x1V105.63 71.41c0x1c1x1V105.21 71.41c0x1c1x1V106.8 72.58c0x1c1x1V107.43 72.58c0x1c1x1V107.43 73c0x1c1x1V106.8 73c0x1c1x1V107.52 71.59c0x1c1x1V107.94 71.59c0x1c1x1V107.94 73c0x1c1x1V107.52 73c0x1c1x1V107.52 70c0x1c1x1V107.94 70c0x1c1x1V107.94 71.41c0x1c1x1V107.52 71.41c0x1c1x1V106.8 70c0x1c1x1V107.43 70c0x1c1x1V107.43 70.42c0x1c1x1V106.8 70.42c0x1c1x1V106.29 70c0x1c1x1V106.71 70c0x1c1x1V106.71 71.41c0x1c1x1V106.29 71.41c0x1c1x1V106.29 71.59c0x1c1x1V106.71 71.59c0x1c1x1V106.71 73c0x1c1x1V106.29 73c0x1c1x1V109.11 72.58c0x1c1x1V109.74 72.58c0x1c1x1V109.74 73c0x1c1x1V109.11 73c0x1c1x1V109.83 71.59c0x1c1x1V110.25 71.59c0x1c1x1V110.25 73c0x1c1x1V109.83 73c0x1c1x1V109.83 70c0x1c1x1V110.25 70c0x1c1x1V110.25 71.41c0x1c1x1V109.83 71.41c0x1c1x1V109.11 70c0x1c1x1V109.74 70c0x1c1x1V109.74 70.42c0x1c1x1V109.11 70.42c0x1c1x1V108.6 70c0x1c1x1V109.02 70c0x1c1x1V109.02 71.41c0x1c1x1V108.6 71.41c0x1c1x1V108.6 71.59c0x1c1x1V109.02 71.59c0x1c1x1V109.02 73c0x1c1x1V108.6 73c0x1c1x1V110.91 70c0x1c1x1V111.33 70c0x1c1x1V112.56 73c0x1c1x1V112.14 73c0x1c1x1V110.91 72.34c0x1c1x1V111.57 72.34c0x1c1x1V111.57 73c0x1c1x1V110.91 73c0x1c1x1V111.9 70c0x1c1x1V112.56 70c0x1c1x1V112.56 70.66c0x1c1x1V111.9 70.66c0x1c1x1</VertList>
+        <PrimList>L0 1L1 2L2 3L3 0L4 5L5 6L6 7L7 4L8 9L9 10L10 11L11 8L12 13L13 14L14 15L15 12L16 17L17 18L18 19L19 16L20 21L21 22L22 23L23 20L24 25L25 26L26 27L27 24L28 29L29 30L30 31L31 28L32 33L33 34L34 35L35 32L36 37L37 38L38 39L39 36L40 41L41 42L42 43L43 40L44 45L45 46L46 47L47 44L48 49L49 50L50 51L51 48L52 53L53 54L54 55L55 52L56 57L57 58L58 59L59 56L60 61L61 62L62 63L63 60L64 65L65 66L66 67L67 64</PrimList>
+    </Shape>
+    <Shape Type="Rect" CutIndex="2" W="8" H="8" Cr="0">
+        <XForm>1 0 0 1 24.27 62</XForm>
+    </Shape>
+    <Shape Type="Ellipse" CutIndex="2" Rx="2" Ry="2">
+        <XForm>1 0 0 1 34.27 62</XForm>
+    </Shape>
+    <Shape Type="Rect" CutIndex="3" W="8" H="8" Cr="0">
+        <XForm>1 0 0 1 44.27 62</XForm>
+    </Shape>
+    <Shape Type="Ellipse" CutIndex="3" Rx="2" Ry="2">
+        <XForm>1 0 0 1 54.27 62</XForm>
+    </Shape>
+    <Shape Type="Rect" CutIndex="4" W="8" H="8" Cr="0">
+        <XForm>1 0 0 1 64.27 62</XForm>
+    </Shape>
+    <Shape Type="Ellipse" CutIndex="4" Rx="2" Ry="2">
+        <XForm>1 0 0 1 74.27 62</XForm>
+    </Shape>
+    <Shape Type="Rect" CutIndex="5" W="8" H="8" Cr="0">
+        <XForm>1 0 0 1 84.27 62</XForm>
+    </Shape>
+    <Shape Type="Ellipse" CutIndex="5" Rx="2" Ry="2">
+        <XForm>1 0 0 1 94.27 62</XForm>
+    </Shape>
+    <Shape Type="Rect" CutIndex="6" W="8" H="8" Cr="0">
+        <XForm>1 0 0 1 104.27 62</XForm>
+    </Shape>
+    <Shape Type="Ellipse" CutIndex="6" Rx="2" Ry="2">
+        <XForm>1 0 0 1 114.27 62</XForm>
+    </Shape>
+    <Shape Type="Rect" CutIndex="7" W="8" H="8" Cr="0">
+        <XForm>1 0 0 1 24.27 50</XForm>
+    </Shape>
+    <Shape Type="Ellipse" CutIndex="7" Rx="2" Ry="2">
+        <XForm>1 0 0 1 34.27 50</XForm>
+    </Shape>
+    <Shape Type="Rect" CutIndex="8" W="8" H="8" Cr="0">
+        <XForm>1 0 0 1 44.27 50</XForm>
+    </Shape>
+    <Shape Type="Ellipse" CutIndex="8" Rx="2" Ry="2">
+        <XForm>1 0 0 1 54.27 50</XForm>
+    </Shape>
+    <Shape Type="Rect" CutIndex="9" W="8" H="8" Cr="0">
+        <XForm>1 0 0 1 64.27 50</XForm>
+    </Shape>
+    <Shape Type="Ellipse" CutIndex="9" Rx="2" Ry="2">
+        <XForm>1 0 0 1 74.27 50</XForm>
+    </Shape>
+    <Shape Type="Rect" CutIndex="10" W="8" H="8" Cr="0">
+        <XForm>1 0 0 1 84.27 50</XForm>
+    </Shape>
+    <Shape Type="Ellipse" CutIndex="10" Rx="2" Ry="2">
+        <XForm>1 0 0 1 94.27 50</XForm>
+    </Shape>
+    <Shape Type="Rect" CutIndex="11" W="8" H="8" Cr="0">
+        <XForm>1 0 0 1 104.27 50</XForm>
+    </Shape>
+    <Shape Type="Ellipse" CutIndex="11" Rx="2" Ry="2">
+        <XForm>1 0 0 1 114.27 50</XForm>
+    </Shape>
+    <Shape Type="Rect" CutIndex="12" W="8" H="8" Cr="0">
+        <XForm>1 0 0 1 24.27 38</XForm>
+    </Shape>
+    <Shape Type="Ellipse" CutIndex="12" Rx="2" Ry="2">
+        <XForm>1 0 0 1 34.27 38</XForm>
+    </Shape>
+    <Shape Type="Rect" CutIndex="13" W="8" H="8" Cr="0">
+        <XForm>1 0 0 1 44.27 38</XForm>
+    </Shape>
+    <Shape Type="Ellipse" CutIndex="13" Rx="2" Ry="2">
+        <XForm>1 0 0 1 54.27 38</XForm>
+    </Shape>
+    <Shape Type="Rect" CutIndex="14" W="8" H="8" Cr="0">
+        <XForm>1 0 0 1 64.27 38</XForm>
+    </Shape>
+    <Shape Type="Ellipse" CutIndex="14" Rx="2" Ry="2">
+        <XForm>1 0 0 1 74.27 38</XForm>
+    </Shape>
+    <Shape Type="Rect" CutIndex="15" W="8" H="8" Cr="0">
+        <XForm>1 0 0 1 84.27 38</XForm>
+    </Shape>
+    <Shape Type="Ellipse" CutIndex="15" Rx="2" Ry="2">
+        <XForm>1 0 0 1 94.27 38</XForm>
+    </Shape>
+    <Shape Type="Rect" CutIndex="16" W="8" H="8" Cr="0">
+        <XForm>1 0 0 1 104.27 38</XForm>
+    </Shape>
+    <Shape Type="Ellipse" CutIndex="16" Rx="2" Ry="2">
+        <XForm>1 0 0 1 114.27 38</XForm>
+    </Shape>
+    <Shape Type="Rect" CutIndex="17" W="8" H="8" Cr="0">
+        <XForm>1 0 0 1 24.27 26</XForm>
+    </Shape>
+    <Shape Type="Ellipse" CutIndex="17" Rx="2" Ry="2">
+        <XForm>1 0 0 1 34.27 26</XForm>
+    </Shape>
+    <Shape Type="Rect" CutIndex="18" W="8" H="8" Cr="0">
+        <XForm>1 0 0 1 44.27 26</XForm>
+    </Shape>
+    <Shape Type="Ellipse" CutIndex="18" Rx="2" Ry="2">
+        <XForm>1 0 0 1 54.27 26</XForm>
+    </Shape>
+    <Shape Type="Rect" CutIndex="19" W="8" H="8" Cr="0">
+        <XForm>1 0 0 1 64.27 26</XForm>
+    </Shape>
+    <Shape Type="Ellipse" CutIndex="19" Rx="2" Ry="2">
+        <XForm>1 0 0 1 74.27 26</XForm>
+    </Shape>
+    <Shape Type="Rect" CutIndex="20" W="8" H="8" Cr="0">
+        <XForm>1 0 0 1 84.27 26</XForm>
+    </Shape>
+    <Shape Type="Ellipse" CutIndex="20" Rx="2" Ry="2">
+        <XForm>1 0 0 1 94.27 26</XForm>
+    </Shape>
+    <Shape Type="Rect" CutIndex="21" W="8" H="8" Cr="0">
+        <XForm>1 0 0 1 104.27 26</XForm>
+    </Shape>
+    <Shape Type="Ellipse" CutIndex="21" Rx="2" Ry="2">
+        <XForm>1 0 0 1 114.27 26</XForm>
+    </Shape>
+    <Shape Type="Rect" CutIndex="22" W="8" H="8" Cr="0">
+        <XForm>1 0 0 1 24.27 14</XForm>
+    </Shape>
+    <Shape Type="Ellipse" CutIndex="22" Rx="2" Ry="2">
+        <XForm>1 0 0 1 34.27 14</XForm>
+    </Shape>
+    <Shape Type="Rect" CutIndex="23" W="8" H="8" Cr="0">
+        <XForm>1 0 0 1 44.27 14</XForm>
+    </Shape>
+    <Shape Type="Ellipse" CutIndex="23" Rx="2" Ry="2">
+        <XForm>1 0 0 1 54.27 14</XForm>
+    </Shape>
+    <Shape Type="Rect" CutIndex="24" W="8" H="8" Cr="0">
+        <XForm>1 0 0 1 64.27 14</XForm>
+    </Shape>
+    <Shape Type="Ellipse" CutIndex="24" Rx="2" Ry="2">
+        <XForm>1 0 0 1 74.27 14</XForm>
+    </Shape>
+    <Shape Type="Rect" CutIndex="25" W="8" H="8" Cr="0">
+        <XForm>1 0 0 1 84.27 14</XForm>
+    </Shape>
+    <Shape Type="Ellipse" CutIndex="25" Rx="2" Ry="2">
+        <XForm>1 0 0 1 94.27 14</XForm>
+    </Shape>
+    <Shape Type="Rect" CutIndex="26" W="8" H="8" Cr="0">
+        <XForm>1 0 0 1 104.27 14</XForm>
+    </Shape>
+    <Shape Type="Ellipse" CutIndex="26" Rx="2" Ry="2">
+        <XForm>1 0 0 1 114.27 14</XForm>
+    </Shape>
+    <Shape Type="Text" CutIndex="0" Font="Arial,-1,4096,5,400,0,0,0,0,0" Str="3 mm plywood cut grid: rows Speed (mm/min), cols Power (%)" H="2.6" LS="0" LnS="0" Ah="0" Av="2" Weld="0" HasBackupPath="0">
+        <XForm>1 0 0 1 10 76</XForm>
+    </Shape>
+    <Notes ShowOnLoad="0" Notes="3 mm plywood cut grid"/>
+</LightBurnProject>

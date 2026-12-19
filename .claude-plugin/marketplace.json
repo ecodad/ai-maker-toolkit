@@ -1,0 +1,17 @@
+{
+  "name": "ai-maker-toolkit",
+  "owner": { "name": "ecodad" },
+  "metadata": {
+    "description": "Skills that let an AI assistant do useful work in a maker's shop.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "lightburn-skills",
+      "source": "./laser-cutting/lightburn",
+      "description": "Laser skills for LightBurn: profile interview, test grids and fit tests as native .lbrn2 projects, file checks and a results log.",
+      "version": "0.1.0",
+      "category": "productivity"
+    }
+  ]
+}

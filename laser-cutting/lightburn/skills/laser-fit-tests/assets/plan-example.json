@@ -1,0 +1,18 @@
+{
+  "name": "plywood-fit-tests-01",
+  "title": "3 mm plywood fit tests",
+  "device": "",
+  "bed": {"width": 300, "height": 300},
+  "max_speed": 6000,
+  "origin": [10, 10],
+  "thickness": 3.0,
+  "gap": 4,
+  "cut": {"speed": 450, "power": 100, "passes": 1, "air": true},
+  "labels": {"burn": true, "speed": 3000, "power": 10, "interval": 0.1, "height": 3, "air": true},
+  "coupons": [
+    {"type": "kerf_square", "size": 20},
+    {"type": "slot_ladder", "widths": [2.70, 2.75, 2.80, 2.85, 2.90, 2.95, 3.00], "length": 20},
+    {"type": "tab", "width": 20},
+    {"type": "finger_ladder", "finger": 10, "allowances": [0, 0.05, 0.10, 0.15]}
+  ]
+}

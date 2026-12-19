@@ -1,0 +1,20 @@
+{
+  "name": "plywood-cut-grid-01",
+  "title": "3 mm plywood cut grid",
+  "device": "",
+  "bed": {"width": 300, "height": 300},
+  "max_speed": 6000,
+  "device_uses_min_power": false,
+  "origin": [10, 10],
+  "mode": "line",
+  "layout": "layer-per-cell",
+  "rows": {"param": "speed", "values": [300, 450, 600, 750, 900]},
+  "cols": {"param": "power", "values": [60, 70, 80, 90, 100]},
+  "fixed": {"passes": 1, "air": true},
+  "shapes": [
+    {"type": "square", "size": 8},
+    {"type": "circle", "diameter": 4}
+  ],
+  "gap": 4,
+  "labels": {"burn": true, "speed": 3000, "power": 10, "interval": 0.1, "height": 3, "air": true}
+}
